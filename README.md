@@ -1,4 +1,4 @@
-# SwitchInfo.py 使用说明文档
+# SwitchInfo 使用说明文档
 
 ## 1. 程序概述
 
